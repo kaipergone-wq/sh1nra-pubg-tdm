@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+*{box-sizing:border-box}
+body{margin:0;background:#090d14;color:#f4f6fb;font-family:Inter,Arial,sans-serif}
+.wrap{max-width:850px;margin:auto;padding:28px 18px 60px}
+header{display:flex;align-items:center;gap:13px;margin:10px 0 28px}
+.mark{width:48px;height:48px;border-radius:14px;background:#f0c44e;color:#111;display:grid;place-items:center;font-weight:900;font-size:28px}
+.eyebrow{color:#e9bd4a;font-size:11px;font-weight:800;letter-spacing:2px;margin:0 0 7px}
+h1{font-size:21px;margin:0;font-weight:900}
+h1 span{color:#e9bd4a}
+.hero{padding:30px 24px;border:1px solid #273142;border-radius:22px;background:linear-gradient(135deg,#171f2d,#0d121c)}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(42px,9vw,70px);line-height:.98;margin:15px 0}
+h2 span{color:#e9bd4a}
+.muted{color:#9aa5b6;line-height:1.6}
+.stats{display:flex;gap:20px;justify-content:space-between;margin-top:28px;flex-wrap:wrap}
+.stats div{display:flex;flex-direction:column;gap:5px}
+.stats b{font-size:22px}
+.stats small,.prize small{color:#9aa5b6;font-size:10px;letter-spacing:1px}
+.prizes,.panel{margin-top:22px;padding:23px;border:1px solid #273142;border-radius:18px;background:#101722}
+h3{margin:0 0 17px;font-size:19px}
+.prizegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.prize{padding:16px;border-radius:12px;background:#1a2432;display:flex;flex-direction:column;gap:8px}
+.prize b{font-size:22px;color:#e9bd4a}
+form{display:grid;gap:14px}
+label{display:grid;gap:7px;color:#bac3d0;font-size:13px}
+input{background:#090f18;border:1px solid #344154;border-radius:10px;padding:14px;color:white;font:inherit}
+button{border:0;border-radius:10px;padding:15px;background:#e9bd4a;color:#111;font-weight:900;font-size:15px}
+button:active{opacity:.8}
+.message{color:#e9bd4a;font-size:13px}
+.count{float:right;color:#e9bd4a}
+ol{padding-left:22px;color:#e9bd4a}
+li{padding:7px 0;color:#f4f6fb}
+li small{color:#9aa5b6}
+footer{text-align:center;color:#657184;font-size:12px;margin-top:30px}
+@media(min-width:650px){.prizegrid{grid-template-columns:repeat(4,1fr)}}
